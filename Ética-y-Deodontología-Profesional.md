@@ -8,10 +8,12 @@
 
 Subir en la Wiki la respuesta a la situación problemática del grupo en conjunto (NO DEBE SUPERAR LOS 10 -DIEZ- RENGLONES ). 
 
-1)Si, se ha cometido delito pues se han publicado datos personales sin consentimiento. Esto vulnera la confidencialidad, la integridad y la disponibilidad de los datos.
+1) Si, se ha cometido delito pues se han difundido datos personales sin consentimiento. Esto vulnera la confidencialidad, la integridad y la disponibilidad de los datos.
 
-2) Fueron vulneradas la ley 25.326 de Protección de datos personales y el artículo 8 de la ley de Delitos Informáticos.
+2) Fueron vulneradas la ley 25.326 de Protección de datos personales y el artículo 8 de la ley 26.388 de Delitos Informáticos.
 
 3) La denuncia puede ser canalizada por la siguientes vías:
-* En la Ciudad de Córdoba mediante El Ministerio Público Fiscal, quien cuenta con la Unidad de Ciberdelito. La misma se puede realizar de modo virtual en el siguiente [link](https://denunciasmpf.mpfcordoba.gob.ar/publicpages/PortalDenuncias), o presencial en Calle  Duarte Quirós 650.
-* A nivel Nacional, mediante la siguiente [página](https://tramitesadistancia.gob.ar/tramitesadistancia/inicio-publico) ingresando a la plataforma tramites a distancia y accediendo a "Denuncia por incumplimiento Ley de Protección de Datos Personales".
+     * En la Ciudad de Córdoba mediante El Ministerio Público Fiscal, quien cuenta con la Unidad de Ciberdelito. La misma se puede realizar de modo virtual en el siguiente [link](https://denunciasmpf.mpfcordoba.gob.ar/publicpages/PortalDenuncias), o presencial en Calle  Duarte Quirós 650.
+     * A nivel Nacional, mediante la siguiente [página](https://tramitesadistancia.gob.ar/tramitesadistancia/inicio-publico) ingresando a la plataforma tramites a distancia y accediendo a "Denuncia por incumplimiento Ley de Protección de Datos Personales".
+
+4) 
